@@ -111,6 +111,8 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="public/images/favicon.ico" type="image/x-icon" sizes="any">
+<link rel="shortcut icon" href="public/images/favicon.ico" type="image/x-icon">
 
 <!-- ═══════════════════════════════════════════════════
      SEO — META TAGS
@@ -202,6 +204,11 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
           tidepurple: '#361D7A', 'tidepurple-light': '#7B5CE0',
           asphalt: '#0C0B10', 'asphalt-800': '#1E1A2E', 'asphalt-700': '#2A2440',
           chalk: '#F4F3F0',
+        },
+        fontSize: {
+          xs: ['14px', { lineHeight: '1.333' }],
+          sm: ['16px', { lineHeight: '1.429' }],
+          base: ['17px', { lineHeight: '1.5' }],
         }
       }
     }
@@ -312,7 +319,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
 </style>
 </head>
 
-<body class="font-body">
+<body class="font-body text-base">
 
 <!-- ════════════════════════════════════════
      S0 — TICKER DE TELEMETRIA (sticky)
@@ -321,7 +328,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
    class="sticky top-0 z-50 block bg-asphalt-800 border-b border-white/5 text-chalk
           py-2 text-center overflow-hidden hover:bg-asphalt-700 transition-colors duration-200"
    aria-label="Ir para a seção de patrocínio">
-  <span class="font-mono-num text-[11px] md:text-xs tracking-wide inline-flex items-center gap-2 px-4">
+  <span class="font-mono-num text-[14px] md:text-xs tracking-wide inline-flex items-center gap-2 px-4">
     <span class="ticker-text inline-block whitespace-nowrap">
       <span class="inline-block w-1.5 h-1.5 rounded-full bg-electric live-dot mr-2"></span>
       ÁGUAS DE LINDÓIA · SP · ATLETA FEDERADO DESDE 2024 · TEMPORADA 2025 EM BUSCA DE PATROCÍNIO · CLIQUE E FALE COM A EQUIPE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -344,7 +351,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
 
   <!-- Navbar mínima -->
   <div class="flex  justify-end md:justify-between px-2 py-2 relative z-10">
-    <img src="public/images/skate_downhill_Matheus_Gatolini_logo.webp"
+    <img src="public/images/skate_downhill_Matheus_Gatolini_logo_v1.webp"
          alt="Logo Matheus Gatolini — atleta profissional de Skate Downhill"
          class="h-24 md:h-36 w-auto"
          onerror="this.style.display='none'">
@@ -409,7 +416,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
         foreach($hero_stats as $hs): ?>
         <div class="border-l-2 border-electric/60 pl-3">
           <p class="font-mono-num text-chalk font-bold text-sm md:text-base leading-none"><?= $hs[0] ?></p>
-          <p class="text-gray-400 text-[11px] uppercase tracking-wide mt-1"><?= $hs[1] ?></p>
+          <p class="text-gray-400 text-[14px] uppercase tracking-wide mt-1"><?= $hs[1] ?></p>
         </div>
         <?php endforeach; ?>
       </div>
@@ -419,6 +426,15 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
 
   <div class="flex justify-center pb-8 animate-bounce relative z-10">
     <span data-lucide="chevrons-down" class="w-6 h-6 text-electric/70"></span>
+  </div>
+</section>
+
+<section id="player-controls" aria-label="Vídeo de Matheus Gatolini">
+  <div class="aspect-video w-full bg-asphalt-800">
+    <iframe class="w-full h-full" src="https://www.youtube.com/embed/8c8RXA7mJRU"
+            title="Matheus Gatolini — Skate Downhill" loading="eager"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
   </div>
 </section>
 
@@ -450,6 +466,27 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
         <p class="text-gray-400 leading-relaxed"><?= $desc ?></p>
       </div>
       <?php endforeach; ?>
+
+      <div class="reveal col-span-1 md:col-span-2 bg-asphalt-800 border border-white/5 rounded-2xl p-8 md:p-10 hover:border-electric/40 transition-colors duration-300">
+        <a href="https://www.instagram.com/gatolini_/" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-electric/15 text-electric mb-6 hover:bg-electric/25 transition-colors"
+           aria-label="Instagram de Matheus Gatolini — @gatolini_">
+          <?= instagram_icon(32) ?>
+        </a>
+        <h3 class="font-display uppercase text-chalk text-xl md:text-2xl mb-3 leading-snug">
+          Siga-me no Instagram:
+          <a href="https://www.instagram.com/gatolini_/" target="_blank" rel="noopener noreferrer"
+             class="text-electric hover:text-electric-dark transition-colors">@gatolini_</a>
+        </h3>
+        <p class="text-gray-400 leading-relaxed mb-4">
+          Bastidores, treinos e etapas direto do asfalto.
+        </p>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Reconhecido pela comunidade competitiva do skate nacional —
+          <a href="https://www.instagram.com/cbskskate/" target="_blank" rel="noopener noreferrer"
+             class="text-electric hover:text-electric-dark transition-colors">@cbskskate</a>.
+        </p>
+      </div>
     </div>
 
   </div>
@@ -576,7 +613,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
       <?php foreach($patrocinadores as $p): ?>
       <div class="reveal bg-asphalt rounded-2xl border border-white/5 overflow-hidden hover:border-tidepurple-light/50 transition-colors duration-300">
         <div class="tape-ribbon py-1.5 px-5">
-          <p class="text-asphalt text-[11px] font-bold uppercase tracking-widest" style="text-shadow:0 1px 0 rgba(255,255,255,.25)"><?= $p['tag'] ?></p>
+          <p class="text-asphalt text-[14px] font-bold uppercase tracking-widest" style="text-shadow:0 1px 0 rgba(255,255,255,.25)"><?= $p['tag'] ?></p>
         </div>
         <div class="p-7 flex flex-col gap-4 h-full">
           <div class="flex items-center min-h-[3.5rem]">
@@ -632,7 +669,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
       <!-- Box 4 — Cota disponível -->
       <div class="reveal bg-asphalt rounded-2xl border border-burn/30 overflow-hidden hover:border-burn/50 transition-colors duration-300">
         <div class="tape-ribbon py-1.5 px-5">
-          <p class="text-asphalt text-[11px] font-bold uppercase tracking-widest" style="text-shadow:0 1px 0 rgba(255,255,255,.25)">Cota Disponível</p>
+          <p class="text-asphalt text-[14px] font-bold uppercase tracking-widest" style="text-shadow:0 1px 0 rgba(255,255,255,.25)">Cota Disponível</p>
         </div>
         <div class="p-7 flex flex-col gap-4 text-center md:text-left">
           <h3 class="font-display uppercase text-chalk text-2xl md:text-3xl">SUA MARCA PODE ESTAR AQUI</h3>
@@ -657,47 +694,6 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
 </section>
 
 <!-- ════════════════════════════════════════
-     S6 — MÍDIA
-     ════════════════════════════════════════ -->
-<section class="bg-asphalt py-20 md:py-28" id="midia" aria-label="Mídia e redes sociais">
-  <div class="max-w-5xl mx-auto px-6">
-
-    <div class="mb-12 reveal text-center">
-      <p class="text-electric font-display uppercase tracking-widest text-sm mb-2">Acompanhe de Perto</p>
-      <h2 class="font-display uppercase text-chalk leading-tight" style="font-size:clamp(2rem,5vw,3.4rem)">
-        VELOCIDADE TAMBÉM<br>SE VÊ DE PERTO
-      </h2>
-    </div>
-
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
-      <div class="reveal lg:col-span-2 rounded-2xl overflow-hidden border border-white/5 aspect-video bg-asphalt-800">
-        <iframe class="w-full h-full" src="https://www.youtube.com/embed/8c8RXA7mJRU"
-                title="Matheus Gatolini — Skate Downhill" loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen></iframe>
-      </div>
-
-      <div class="reveal flex flex-col gap-4">
-        <a href="https://www.instagram.com/gatolini_/" target="_blank" rel="noopener noreferrer"
-           class="flex-1 bg-asphalt-800 rounded-2xl border border-white/5 p-6 flex flex-col justify-center
-                  hover:border-electric/40 transition-colors duration-300">
-          <span class="text-electric mb-2"><?= instagram_icon(28) ?></span>
-          <p class="text-chalk font-semibold">@gatolini_</p>
-          <p class="text-gray-400 text-sm mt-1">Bastidores, treinos e etapas direto do asfalto.</p>
-        </a>
-        <div class="bg-asphalt-800 rounded-2xl border border-white/5 p-6">
-          <p class="text-gray-400 text-sm">
-            Reconhecido pela comunidade competitiva do skate nacional —
-            <a href="https://www.instagram.com/cbskskate/" target="_blank" rel="noopener noreferrer" class="text-electric hover:text-electric-dark py-2.5 inline-block">@cbskskate</a>.
-          </p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════
      S7 — CONTATO FINAL
      ════════════════════════════════════════ -->
 <section class="bg-burn py-16 md:py-20" aria-label="Fale com a equipe de Matheus Gatolini" id="contato">
@@ -705,7 +701,7 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
     <h2 class="font-display uppercase text-asphalt leading-tight mb-4" style="font-size:clamp(2rem,5vw,3.2rem)">
       ESCASSEZ TEM DATA DE VALIDADE
     </h2>
-    <p class="text-asphalt/80 text-lg max-w-xl mx-auto mb-8">
+    <p class="text-asphalt/80 text-xl max-w-xl mx-auto mb-8">
       Cada temporada sem patrocinador é uma temporada que a concorrência pode aproveitar para chegar primeiro.
       Fale agora com a equipe de Matheus Gatolini.
     </p>
@@ -723,11 +719,11 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
 <!-- ════════════════════════════════════════
      FOOTER
      ════════════════════════════════════════ -->
-<footer class="bg-asphalt-800 border-t border-white/5 py-8 sm:py-10 lg:py-12" aria-label="Rodapé">
+<footer class="bg-asphalt-800 border-t border-white/5 py-8 sm:py-10 lg:py-12 text-sm" aria-label="Rodapé">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center gap-6 text-center">
 
     <a href="#topo" class="inline-flex justify-center" aria-label="Voltar ao topo — Matheus Gatolini">
-      <img src="public/images/skate_downhill_Matheus_Gatolini_logo.webp"
+      <img src="public/images/skate_downhill_Matheus_Gatolini_logo_v1.webp"
            alt="Logo Matheus Gatolini — atleta profissional de Skate Downhill"
            class="w-auto max-w-[min(280px,80vw)] object-contain mx-auto"
            onerror="this.style.display='none'">
@@ -752,12 +748,12 @@ $brunoModalHtml = '<p>Quem me acompanha no <a href="https://www.youtube.com/@bru
       </a>
     </nav>
 
-    <p class="text-gray-500 text-[11px] sm:text-xs leading-relaxed w-full border-t border-white/5 pt-6">
+    <p class="text-gray-500 leading-relaxed w-full border-t border-white/5 pt-6">
       © 2025 Matheus Gatolini · Skate Downhill. Todos os direitos reservados.
     </p>
 
     <button type="button"
-            class="bruno-open-card text-gray-500 hover:text-electric transition-colors font-medium text-[11px] sm:text-xs underline-offset-2 hover:underline py-2 px-1 leading-snug">
+            class="bruno-open-card text-gray-500 hover:text-electric transition-colors font-medium underline-offset-2 hover:underline py-2 px-1 leading-snug">
       Site criado e mantido por Bruno Goulart
     </button>
 

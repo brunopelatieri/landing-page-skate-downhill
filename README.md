@@ -189,7 +189,7 @@ matheusgatoliniskate/
 │   ├── images/
 │   │   ├── skate_downhill_Matheus_Gatolini_hero.webp
 │   │   ├── skate_downhill_Matheus_Gatolini_og.webp
-│   │   ├── skate_downhill_Matheus_Gatolini_logo.webp
+│   │   ├── skate_downhill_Matheus_Gatolini_logo_v1.webp
 │   │   ├── skate_downhill_Matheus_Gatolini_essenciaurbana_logo.webp
 │   │   └── skate_downhill_Matheus_Gatolini_almaboards_logo.webp
 │   └── js/
